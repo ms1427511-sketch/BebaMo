@@ -1,0 +1,8 @@
+// Change the team in Xcode Signing & Capabilities, or set it here.
+DEVELOPMENT_TEAM =
+// Change this if Apple says the identifier is unavailable.
+APP_IDENTIFIER = com.mohamed.bebamo
+APP_GROUP = group.$(APP_IDENTIFIER)
+CLOUD_CONTAINER = iCloud.$(APP_IDENTIFIER)
+MARKETING_VERSION = 1.0
+CURRENT_PROJECT_VERSION = 1

@@ -1,0 +1,2 @@
+PASS: OpenStep project parses; all object/file references resolve; widget embeds and depends correctly; both targets include privacy manifests; entitlements match; plist/JSON/XML parse; opaque 1024px icon valid.
+NOT RUN: Swift compilation, Apple signing, CloudKit operations, simulator/device tests or TestFlight upload.
